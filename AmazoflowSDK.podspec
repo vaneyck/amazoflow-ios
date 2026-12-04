@@ -6,7 +6,7 @@ Pod::Spec.new do |s|
   # Proprietary placeholder: replace with the real license terms before publishing the pod.
   s.license          = { :type => 'Proprietary', :text => 'All rights reserved.' }
   s.author           = { 'AmazoFlow' => 'https://amazoflow.com' }
-  s.source           = { :git => 'https://github.com/vaneyck/amazoflow-ios.git', :tag => s.version.to_s }
+  s.source           = { :git => 'https://github.com/vaneyck/amazoflow-ios.git', :tag => "v#{s.version}" }
 
   s.platform         = :ios, '13.0'
   s.swift_version    = '5.9'

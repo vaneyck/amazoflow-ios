@@ -4,8 +4,6 @@ Native iOS SDK for [AmazoFlow](https://amazoflow.com): user identity, events, de
 
 This repository is the native core. The Flutter plugin in `vaneyck/amazoflow-flutter` reuses it.
 
-> The repository is private. Xcode and CocoaPods need GitHub credentials that can read it (see [Install](#install)).
-
 ## Contents
 
 - [Install](#install)
@@ -32,15 +30,13 @@ In Xcode, choose File > Add Package Dependencies and enter the repository URL, o
 
 Add the `AmazoflowSDK` product to your app target. `AmazoflowSDK` re-exports `AmazoflowCore`, so `import AmazoflowSDK` is enough.
 
-Because the repository is private, Xcode must be able to authenticate to GitHub: sign in under Xcode > Settings > Accounts with a GitHub account that can read the repository, or use a token with read access to it.
-
 ### CocoaPods
 
 ```ruby
-pod 'AmazoflowSDK', :git => 'https://github.com/vaneyck/amazoflow-ios.git', :tag => '0.1.0'
+pod 'AmazoflowSDK', :git => 'https://github.com/vaneyck/amazoflow-ios.git', :tag => 'v0.1.0'
 ```
 
-The podspec is `AmazoflowSDK.podspec` at the repository root. It compiles the logic and the platform glue as one module, `AmazoflowSDK`. Git authentication applies here too, because CocoaPods clones the repository with your local git credentials.
+The podspec is `AmazoflowSDK.podspec` at the repository root. It compiles the logic and the platform glue as one module, `AmazoflowSDK`.
 
 ## Quick start
 
