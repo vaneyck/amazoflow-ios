@@ -109,9 +109,11 @@ public struct AFPlatformDeviceInfo: AFDeviceInfoSource {
         case .authorized: return "authorized"
         case .provisional: return "provisional"
         default:
-            if #available(iOS 14.0, macOS 11.0, *), status == .ephemeral {
+            #if os(iOS)
+            if #available(iOS 14.0, *), status == .ephemeral {
                 return "ephemeral"
             }
+            #endif
             return "notDetermined"
         }
     }
