@@ -221,6 +221,7 @@ final class CoreTests: XCTestCase {
         let h = AFHarness(options: AFHarness.quiet)
         await h.core.start()
         await h.core.flush()
+        h.transport.responder = { _, _ in throw URLError(.notConnectedToInternet) }
         await h.core.onBackground()
         h.info.info = AFRawDeviceInfo(
             appId: "com.example.app", appVersion: "1.0.0", appBuild: "1", platform: "android",
@@ -310,6 +311,9 @@ final class CoreTests: XCTestCase {
         await h.core.start()
         let first = await h.core.sessionId
         let base = (await h.queued()).count
+        // onBackground starts an unawaited flush; offline keeps it from draining the outbox
+        // while the test is reading it.
+        h.transport.responder = { _, _ in throw URLError(.notConnectedToInternet) }
 
         await h.core.onBackground()
         h.advance(300)
