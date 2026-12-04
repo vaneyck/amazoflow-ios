@@ -1,0 +1,43 @@
+name: SampleApp
+options:
+  bundleIdPrefix: com.amazoflow
+  deploymentTarget:
+    iOS: "13.0"
+  createIntermediateGroups: true
+
+packages:
+  AmazoflowSDK:
+    path: ../..
+
+targets:
+  SampleApp:
+    type: application
+    platform: iOS
+    sources:
+      - path: SampleApp
+        excludes:
+          - Info.plist
+    info:
+      path: SampleApp/Info.plist
+      properties:
+        CFBundleDisplayName: AmazoFlow Sample
+        CFBundleShortVersionString: "0.1.0"
+        CFBundleVersion: "1"
+        CFBundleDevelopmentRegion: en
+        LSRequiresIPhoneOS: true
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.amazoflow.sample
+        PRODUCT_NAME: SampleApp
+        SWIFT_VERSION: "5.9"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        CODE_SIGN_STYLE: Automatic
+        GENERATE_INFOPLIST_FILE: NO
+    dependencies:
+      - package: AmazoflowSDK
+        product: AmazoflowSDK
