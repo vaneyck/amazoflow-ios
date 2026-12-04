@@ -45,7 +45,7 @@ struct ContentView: View {
                     Text(status)
                 }
             }
-            .navigationTitle("AmazoFlow")
+            .navigationBarTitle("AmazoFlow")
         }
         .onAppear(perform: start)
     }
@@ -72,6 +72,6 @@ struct DetailView: View {
         Text("Detail screen")
             .padding()
             .amazoflowScreen("sample/detail")
-            .navigationTitle("Detail")
+            .navigationBarTitle("Detail")
     }
 }
