@@ -1,0 +1,131 @@
+{
+  "secret": "test-secret-do-not-use",
+  "vectors": [
+    {
+      "projectId": "proj-alpha",
+      "sourceType": "reminder",
+      "sourceId": "rem-001",
+      "userId": "user-1",
+      "occurrenceKey": "2026-12-03",
+      "input": "proj-alpha|reminder|rem-001|user-1|2026-12-03",
+      "nid": "n_tnji6ah25mqmngb45ept"
+    },
+    {
+      "projectId": "proj-alpha",
+      "sourceType": "reminder",
+      "sourceId": "rem-001",
+      "userId": "user-1",
+      "occurrenceKey": "2026-12-04",
+      "input": "proj-alpha|reminder|rem-001|user-1|2026-12-04",
+      "nid": "n_jsxqxrd5jxvxstdne7wk"
+    },
+    {
+      "projectId": "proj-alpha",
+      "sourceType": "reminder",
+      "sourceId": "rem-002",
+      "userId": "user-1",
+      "occurrenceKey": "2026-12-03",
+      "input": "proj-alpha|reminder|rem-002|user-1|2026-12-03",
+      "nid": "n_ytdqjy4zls6vbecqng3p"
+    },
+    {
+      "projectId": "proj-alpha",
+      "sourceType": "reminder",
+      "sourceId": "rem-001",
+      "userId": "user-2",
+      "occurrenceKey": "2026-12-03",
+      "input": "proj-alpha|reminder|rem-001|user-2|2026-12-03",
+      "nid": "n_xl4yzfdjqvjnpdk76ziw"
+    },
+    {
+      "projectId": "proj-beta",
+      "sourceType": "reminder",
+      "sourceId": "rem-001",
+      "userId": "user-1",
+      "occurrenceKey": "2026-12-03",
+      "input": "proj-beta|reminder|rem-001|user-1|2026-12-03",
+      "nid": "n_huv3sel3q6lzmh6mqgm3"
+    },
+    {
+      "projectId": "proj-alpha",
+      "sourceType": "campaign_step",
+      "sourceId": "sa-7c1e",
+      "userId": "user-1",
+      "occurrenceKey": "sa-7c1e",
+      "input": "proj-alpha|campaign_step|sa-7c1e|user-1|sa-7c1e",
+      "nid": "n_wrkwb773cac7wrp72vfi"
+    },
+    {
+      "projectId": "proj-alpha",
+      "sourceType": "campaign_step",
+      "sourceId": "sa-7c1f",
+      "userId": "user-1",
+      "occurrenceKey": "sa-7c1f",
+      "input": "proj-alpha|campaign_step|sa-7c1f|user-1|sa-7c1f",
+      "nid": "n_fletqielifua4ixgo46f"
+    },
+    {
+      "projectId": "proj-beta",
+      "sourceType": "campaign_step",
+      "sourceId": "sa-7c1e",
+      "userId": "user-3",
+      "occurrenceKey": "sa-7c1e",
+      "input": "proj-beta|campaign_step|sa-7c1e|user-3|sa-7c1e",
+      "nid": "n_bzgyurz2mthihyh26s4x"
+    },
+    {
+      "projectId": "proj-alpha",
+      "sourceType": "reminder",
+      "sourceId": "rem-003",
+      "userId": "a|b",
+      "occurrenceKey": "2026-12-03",
+      "input": "proj-alpha|reminder|rem-003|a%7Cb|2026-12-03",
+      "nid": "n_iyvjrdcdni7vvqfjgizg"
+    },
+    {
+      "projectId": "proj-alpha",
+      "sourceType": "campaign_step",
+      "sourceId": "sa-7c20",
+      "userId": "org|team|user",
+      "occurrenceKey": "sa-7c20",
+      "input": "proj-alpha|campaign_step|sa-7c20|org%7Cteam%7Cuser|sa-7c20",
+      "nid": "n_c2trqfvk4jnxaglooyuc"
+    },
+    {
+      "projectId": "proj-alpha",
+      "sourceType": "reminder",
+      "sourceId": "rem-001",
+      "userId": "José",
+      "occurrenceKey": "2026-12-03",
+      "input": "proj-alpha|reminder|rem-001|Jos%C3%A9|2026-12-03",
+      "nid": "n_4g4alto6ev25nmso2cng"
+    },
+    {
+      "projectId": "proj-alpha",
+      "sourceType": "reminder",
+      "sourceId": "rem-004",
+      "userId": "Jane Doe 100%",
+      "occurrenceKey": "2026-12-03",
+      "input": "proj-alpha|reminder|rem-004|Jane%20Doe%20100%25|2026-12-03",
+      "nid": "n_e4wjfdcquyxbxcedbjcz"
+    },
+    {
+      "projectId": "proj-alpha",
+      "sourceType": "reminder",
+      "sourceId": "rem-005",
+      "userId": "🙂",
+      "occurrenceKey": "2026-03-29",
+      "input": "proj-alpha|reminder|rem-005|%F0%9F%99%82|2026-03-29",
+      "nid": "n_tarcf2mlq5subnymjkka"
+    },
+    {
+      "projectId": "proj.v2_beta~x",
+      "sourceType": "reminder",
+      "sourceId": "rem-006",
+      "userId": "u+/=&?#",
+      "occurrenceKey": "2026-11-01",
+      "input": "proj.v2_beta~x|reminder|rem-006|u%2B%2F%3D%26%3F%23|2026-11-01",
+      "nid": "n_wtq25xbdk7mgs4kisxne"
+    }
+  ]
+}
