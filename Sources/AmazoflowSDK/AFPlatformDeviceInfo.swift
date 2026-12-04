@@ -86,10 +86,19 @@ public struct AFPlatformDeviceInfo: AFDeviceInfoSource {
     }
     #endif
 
+    /// True in a real app or app extension process, where UserNotifications can be used.
+    static var runsInAppBundle: Bool {
+        let ext = Bundle.main.bundleURL.pathExtension
+        return ext == "app" || ext == "appex"
+    }
+
     /// The authorization string Dart expects: `notDetermined|denied|provisional|authorized|ephemeral`.
     /// Nil where UserNotifications does not exist.
     static func notificationAuthorization() async -> String? {
         #if canImport(UserNotifications)
+        // UNUserNotificationCenter.current() traps outside an app bundle (for example `swift test`
+        // on macOS), so report nil there.
+        guard AFPlatformDeviceInfo.runsInAppBundle else { return nil }
         return await withCheckedContinuation { continuation in
             UNUserNotificationCenter.current().getNotificationSettings { settings in
                 continuation.resume(returning: authorizationString(settings.authorizationStatus))
