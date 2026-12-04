@@ -14,6 +14,17 @@ jobs:
         run: swift build
       - name: Test
         run: swift test
+      - name: Install XcodeGen
+        run: brew install xcodegen
+      - name: Generate sample app project
+        run: cd Examples/SampleApp && xcodegen generate
+      - name: Build sample app for iOS Simulator
+        run: |
+          xcodebuild -project Examples/SampleApp/SampleApp.xcodeproj \
+            -scheme SampleApp \
+            -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO \
+            build
 
   linux:
     runs-on: ubuntu-latest
