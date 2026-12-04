@@ -1,0 +1,117 @@
+{
+  "namespace": "9d742aaf-a838-5112-a725-b1304ef88bc9",
+  "vectors": [
+    {
+      "nid": "n_tnji6ah25mqmngb45ept",
+      "installationId": "inst_ios_01",
+      "type": "scheduled",
+      "actionId": "",
+      "name": "n_tnji6ah25mqmngb45ept|inst_ios_01|scheduled|",
+      "messageId": "5638891e-4e53-522f-b783-80e0a2a25d0c"
+    },
+    {
+      "nid": "n_tnji6ah25mqmngb45ept",
+      "installationId": "inst_android_01",
+      "type": "delivered",
+      "actionId": "",
+      "name": "n_tnji6ah25mqmngb45ept|inst_android_01|delivered|",
+      "messageId": "8c83d4ec-40d1-582e-9ee9-cd74a287e47a"
+    },
+    {
+      "nid": "n_jsxqxrd5jxvxstdne7wk",
+      "installationId": "inst_ios_01",
+      "type": "opened",
+      "actionId": "",
+      "name": "n_jsxqxrd5jxvxstdne7wk|inst_ios_01|opened|",
+      "messageId": "c218dc63-0c12-5fe8-aa59-c20c388b14eb"
+    },
+    {
+      "nid": "n_jsxqxrd5jxvxstdne7wk",
+      "installationId": "inst_android_02",
+      "type": "action_tapped",
+      "actionId": "snooze_10m",
+      "name": "n_jsxqxrd5jxvxstdne7wk|inst_android_02|action_tapped|snooze_10m",
+      "messageId": "a061cda2-5bba-5813-ae35-e93cf2ed494e"
+    },
+    {
+      "nid": "n_ytdqjy4zls6vbecqng3p",
+      "installationId": "inst_ios_02",
+      "type": "action_tapped",
+      "actionId": "buy-now",
+      "name": "n_ytdqjy4zls6vbecqng3p|inst_ios_02|action_tapped|buy-now",
+      "messageId": "d6e71e9e-b4cd-560a-bfb6-20bac67c32da"
+    },
+    {
+      "nid": "n_ytdqjy4zls6vbecqng3p",
+      "installationId": "inst_android_01",
+      "type": "dismissed",
+      "actionId": "",
+      "name": "n_ytdqjy4zls6vbecqng3p|inst_android_01|dismissed|",
+      "messageId": "116f22d2-9a3f-54e5-ad73-200504ee7df2"
+    },
+    {
+      "nid": "n_xl4yzfdjqvjnpdk76ziw",
+      "installationId": "inst_ios_03",
+      "type": "cancelled",
+      "actionId": "",
+      "name": "n_xl4yzfdjqvjnpdk76ziw|inst_ios_03|cancelled|",
+      "messageId": "9a042d51-9c04-57fd-bea8-d7cbc899fbfb"
+    },
+    {
+      "nid": "n_huv3sel3q6lzmh6mqgm3",
+      "installationId": "inst_android_03",
+      "type": "suppressed",
+      "actionId": "",
+      "name": "n_huv3sel3q6lzmh6mqgm3|inst_android_03|suppressed|",
+      "messageId": "01adfb44-97c0-5fae-9f13-b668080d8ea2"
+    },
+    {
+      "nid": "n_wrkwb773cac7wrp72vfi",
+      "installationId": "inst_ios_01",
+      "type": "deep_link_opened",
+      "actionId": "",
+      "name": "n_wrkwb773cac7wrp72vfi|inst_ios_01|deep_link_opened|",
+      "messageId": "4b37fe49-613e-52be-a900-e89bd98e2e32"
+    },
+    {
+      "nid": "n_fletqielifua4ixgo46f",
+      "installationId": "inst_android_02",
+      "type": "deep_link_failed",
+      "actionId": "",
+      "name": "n_fletqielifua4ixgo46f|inst_android_02|deep_link_failed|",
+      "messageId": "6cb28fdc-27fb-5e41-b019-8650471b7efb"
+    },
+    {
+      "nid": "n_bzgyurz2mthihyh26s4x",
+      "installationId": "inst_ios_02",
+      "type": "opened",
+      "actionId": "default",
+      "name": "n_bzgyurz2mthihyh26s4x|inst_ios_02|opened|default",
+      "messageId": "c10f508f-fa9f-50c0-967a-45dcf4c906d2"
+    },
+    {
+      "nid": "n_iyvjrdcdni7vvqfjgizg",
+      "installationId": "inst_android_01",
+      "type": "scheduled",
+      "actionId": "",
+      "name": "n_iyvjrdcdni7vvqfjgizg|inst_android_01|scheduled|",
+      "messageId": "f1a7a1af-47a7-5d6a-9c97-8f96db22f986"
+    },
+    {
+      "nid": "n_c2trqfvk4jnxaglooyuc",
+      "installationId": "inst_ios_03",
+      "type": "cancelled",
+      "actionId": "reply.v2",
+      "name": "n_c2trqfvk4jnxaglooyuc|inst_ios_03|cancelled|reply.v2",
+      "messageId": "6cc23b1f-47e4-5c08-bd37-970a1acf80b8"
+    },
+    {
+      "nid": "n_4g4alto6ev25nmso2cng",
+      "installationId": "inst_android_03",
+      "type": "delivered",
+      "actionId": "image_tap",
+      "name": "n_4g4alto6ev25nmso2cng|inst_android_03|delivered|image_tap",
+      "messageId": "81044395-36e5-58e4-9650-8012a4e896d5"
+    }
+  ]
+}
